@@ -28,16 +28,7 @@
   <img src="https://skillicons.dev/icons?i=py,r,mysql,mongodb,html,css,react,git,github,vscode,figma&perline=6" alt="Toolkit" />
 </p>
 
----
 
-### 🌷 GitHub Activity
-
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=GoviHerath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F4A6C1&icon_color=F4A6C1&text_color=e2e8f0" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoviHerath&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4A6C1&text_color=e2e8f0" />
-</p>
-
----
 
 <p align="center">
   <sub> Thanks for visiting my profile! Have a lovely day 🤍</sub>
